@@ -199,7 +199,7 @@
 
         <!-- 3. Heavenly Blessings -->
         <div class="space-y-0.5">
-          <p class="font-serifhead text-xl sm:text-2xl font-bold text-garnet-800 tracking-wide">
+          <p class="font-serifhead italic text-base sm:text-lg text-mutedtaupe">
             With the heavenly blessings of
           </p>
           <p class="font-serifhead text-xl sm:text-2xl font-bold text-garnet-800 tracking-wide">
@@ -213,7 +213,7 @@
             We,
           </p>
           <p class="font-serifhead text-2xl sm:text-3xl font-bold text-garnet-800 tracking-wide">
-            Nima and Sachin Parmaj
+            Nima &amp; Sachin Parmaj
           </p>
           <p class="font-serifhead text-lg sm:text-xl text-umber leading-snug pt-0.5">
             cordially invite you to shower your love and blessings on the wedding occasion of our son
@@ -244,10 +244,10 @@
         <!-- 6. Compliments & Blessing Note -->
         <div class="space-y-0.5">
           <p class="font-serifhead italic text-base sm:text-lg text-mutedtaupe">
-            With Best Compliments
+            With Best Compliments From
           </p>
           <p class="font-serifhead text-lg sm:text-xl font-semibold text-umber">
-            Parmaj, Nille, Gunjal Families, Relatives and Friends
+            Parmaj, Nille, Gunjal Families, Relatives &amp; Friends
           </p>
         </div>
 
@@ -566,7 +566,27 @@
         'DTEND;TZID=Asia/Kolkata:20270201T233000',
         'SUMMARY:Shaam Shaandaar: Sangeet (Chi. Jateen & Chi. Sou. Kan. Aditi)',
         `LOCATION:${venueLocation}`,
-        'DESCRIPTION:|| Shri Veetaragaya Namah || Sangeet Celebration. Hosts: Nima and Sachin Parmaj. Presents in blessings only.',
+        'DESCRIPTION:|| Shri Veetaragaya Namah || Sangeet Celebration. Hosts: Nima & Sachin Parmaj. Presents in blessings only.',
+        'END:VEVENT',
+        // 2. Shubh Vivah Muhurtham
+        'BEGIN:VEVENT',
+        'UID:jateen-aditi-muhurtham-20270202@weddinginvite',
+        'DTSTAMP:20261214T070000Z',
+        'DTSTART;TZID=Asia/Kolkata:20270202T101800',
+        'DTEND;TZID=Asia/Kolkata:20270202T133000',
+        'SUMMARY:Shubh Vivah: Muhurtham (Chi. Jateen & Chi. Sou. Kan. Aditi)',
+        `LOCATION:${venueLocation}`,
+        'DESCRIPTION:|| Shri Veetaragaya Namah || Wedding Ceremony Muhurtham at 10:18 AM. Hosts: Nima & Sachin Parmaj. Presents in blessings only.',
+        'END:VEVENT',
+        // 3. Wedding Reception
+        'BEGIN:VEVENT',
+        'UID:jateen-aditi-reception-20270202@weddinginvite',
+        'DTSTAMP:20261214T070000Z',
+        'DTSTART;TZID=Asia/Kolkata:20270202T193000',
+        'DTEND;TZID=Asia/Kolkata:20270202T233000',
+        'SUMMARY:Wedding Reception (Chi. Jateen & Chi. Sou. Kan. Aditi)',
+        `LOCATION:${venueLocation}`,
+        'DESCRIPTION:|| Shri Veetaragaya Namah || Wedding Reception at 7:30 PM Onwards. Hosts: Nima & Sachin Parmaj. Presents in blessings only.',
         'END:VEVENT',
         // 2. Shubh Vivah Muhurtham
         'BEGIN:VEVENT',
@@ -587,26 +607,6 @@
         'SUMMARY:Wedding Reception (Chi. Jateen & Chi. Sou. Kan. Aditi)',
         `LOCATION:${venueLocation}`,
         'DESCRIPTION:|| Shri Veetaragaya Namah || Wedding Reception at 7:30 PM Onwards. Hosts: Nima and Sachin Parmaj. Presents in blessings only.',
-        'END:VEVENT',
-        // 2. Shubh Vivah Muhurtham
-        'BEGIN:VEVENT',
-        'UID:jateen-aditi-muhurtham-20270202@weddinginvite',
-        'DTSTAMP:20261214T070000Z',
-        'DTSTART;TZID=Asia/Kolkata:20270202T101800',
-        'DTEND;TZID=Asia/Kolkata:20270202T133000',
-        'SUMMARY:Shubh Vivah: Muhurtham (Chi. Jateen & Chi. Sou. Kan. Aditi)',
-        `LOCATION:${venueLocation}`,
-        'DESCRIPTION:|| Shri Veetaragaya Namah || Wedding Ceremony Muhurtham at 10:18 AM. Hosts: Sou. Nima and Shri Sachin Parmaj. Presents in blessings only.',
-        'END:VEVENT',
-        // 3. Wedding Reception
-        'BEGIN:VEVENT',
-        'UID:jateen-aditi-reception-20270202@weddinginvite',
-        'DTSTAMP:20261214T070000Z',
-        'DTSTART;TZID=Asia/Kolkata:20270202T193000',
-        'DTEND;TZID=Asia/Kolkata:20270202T233000',
-        'SUMMARY:Wedding Reception (Chi. Jateen & Chi. Sou. Kan. Aditi)',
-        `LOCATION:${venueLocation}`,
-        'DESCRIPTION:|| Shri Veetaragaya Namah || Wedding Reception at 7:30 PM Onwards. Hosts: Sou. Nima and Shri Sachin Parmaj. Presents in blessings only.',
         'END:VEVENT',
         'END:VCALENDAR'
       ].join('\r\n');
